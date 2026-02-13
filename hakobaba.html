@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haktan Üner</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    transition:0.3s;
+}
+
+body{
+    background: linear-gradient(135deg, #000000, #1a0000);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+body.light{
+    background: linear-gradient(135deg, #ffffff, #ffdddd);
+    color:black;
+}
+
+.container{
+    text-align:center;
+    max-width:500px;
+    padding:20px;
+}
+
+h1{
+    font-size:32px;
+    color:#ff0000;
+    margin-bottom:20px;
+    letter-spacing:2px;
+}
+
+body.light h1{
+    color:#cc0000;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid red;
+    margin-bottom:20px;
+}
+
+.story{
+    font-size:15px;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    margin:8px;
+    background: linear-gradient(45deg, red, yellow);
+    color:black;
+    font-weight:600;
+    border-radius:30px;
+    text-decoration:none;
+    border:none;
+    cursor:pointer;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px red;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Haktan Üner</h1>
+
+    <img src="https://raw.githubusercontent.com/miracuner6/hakobaba/main/profil.jpg" class="profile-img" alt="Haktan Üner">
+
+    <p class="story">
+        Merhaba, ben Haktan Üner 5 Mayıs 2016'da doğdum. 2019'da kreşe başladım. 
+        2022'de ilkokula başladım ve şu an 4. sınıfım. Ayşe Melek adında bir kardeşim var. 
+        Annemin adı Nazan, babamın adı Savaş. Okul hayatım boyunca derslerime çalıştım ve 
+        sınıf birincisi oldum. Babam cezaevinde, annem ise fabrikada çalışıyor. 
+        Biz annemle babaannemde kalıyoruz.
+    </p>
+
+    <button class="btn" onclick="temaDegistir()">Tema Değiştir</button>
+    <button class="btn" onclick="selamVer()">Tıkla</button>
+
+</div>
+
+<script>
+function temaDegistir() {
+    document.body.classList.toggle("light");
+}
+
+function selamVer() {
+    alert("hako babanın sana selamı var :)");
+}
+</script>
+
+</body>
+</html>
